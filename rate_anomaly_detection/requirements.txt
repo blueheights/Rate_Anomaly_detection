@@ -1,0 +1,12 @@
+flask
+pandas
+numpy
+matplotlib
+plotly
+xgboost
+scikit-learn
+statsmodels
+tensorflow
+keras
+prophet
+pyod
